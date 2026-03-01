@@ -26,7 +26,7 @@
     svg {
       top: calc(100% + 10px);
       position: absolute;
-      rotate:280deg;
+      rotate: 280deg;
       scale: -1 1;
       left: -80%;
       width: 60px;
@@ -61,7 +61,10 @@
 }
 
 @layer explode {
-  .icon::after, .icon__svg, main, .icon {
+  .icon::after,
+  .icon__svg,
+  main,
+  .icon {
     transform-style: preserve-3d;
   }
 
@@ -71,29 +74,30 @@
     }
   }
 
-  
   [data-explode='true'] {
     main {
-      transform: rotateX(-24deg) rotateY(32deg) rotateX(90deg) translate3d(0, 0, calc(var(--step, 0) * -2.5));
-      transition: transform 0.26s ease-out
+      transform: rotateX(-24deg) rotateY(32deg) rotateX(90deg)
+        translate3d(0, 0, calc(var(--step, 0) * -2.5));
+      transition: transform 0.26s ease-out;
     }
-    
-    .icon::after, .icon__svg {
+
+    .icon::after,
+    .icon__svg {
       transform: translate3d(0, 0, calc(var(--step, 0) * var(--index, 0)));
       transition: transform 0.26s 0.5s ease-out;
     }
-    
+
     .icon::after {
       --index: 1;
     }
     .icon__svg:nth-of-type(1) {
       --index: 2;
     }
-    
+
     .icon__svg:nth-of-type(2) {
       --index: 3;
     }
-    
+
     .icon__svg:nth-of-type(3) {
       --index: 4;
     }
@@ -104,9 +108,10 @@
   main {
     --step: 50px;
     transform: rotateX(0) rotateY(0) rotateX(0) translate3d(0, 0, 0);
-    transition: transform 0.26s 0.5s ease-out
+    transition: transform 0.26s 0.5s ease-out;
   }
-  .icon::after, .icon__svg {
+  .icon::after,
+  .icon__svg {
     transform: translate3d(0, 0, 0);
     transition: transform 0.26s 0s ease-out;
   }
@@ -115,17 +120,28 @@
 @layer point {
   .icon {
     &::after {
-      mask: linear-gradient(calc(var(--pointer-angle) * 1deg), #ffffff80, #ffffff30 30% 60%, #fff);
+      mask: linear-gradient(
+        calc(var(--pointer-angle) * 1deg),
+        #ffffff80,
+        #ffffff30 30% 60%,
+        #fff
+      );
     }
   }
   .icon__cloud-stroke {
-    mask: linear-gradient(calc(var(--pointer-angle) * 1deg), #ffffff90, #ffffff30 30% 40%, #fff) 50% 50% / calc(100% + 10px) calc(100% + 10px)  no-repeat;
+    mask: linear-gradient(
+        calc(var(--pointer-angle) * 1deg),
+        #ffffff90,
+        #ffffff30 30% 40%,
+        #fff
+      )
+      50% 50% / calc(100% + 10px) calc(100% + 10px) no-repeat;
   }
   .icon__sun-stroke {
     stroke-width: 14px;
-    mask: linear-gradient(calc(var(--pointer-angle) * 1deg), #fff, #0000) 50% 50% / calc(100% + 14px) calc(100% + 14px)  no-repeat;
+    mask: linear-gradient(calc(var(--pointer-angle) * 1deg), #fff, #0000) 50%
+      50% / calc(100% + 14px) calc(100% + 14px) no-repeat;
   }
-  
 }
 
 @layer demo {
@@ -136,14 +152,14 @@
     background: #000;
     touch-action: none;
   }
-  
+
   .icon {
     -webkit-tap-highlight-color: #0000;
     cursor: pointer;
     border-radius: 24.222222%;
     width: 64px;
     aspect-ratio: 1;
-/*     height: 64px;
+    /*     height: 64px;
     width: 196px; */
     background: #0000;
     border: 1px solid #0000;
@@ -162,7 +178,6 @@
 
     .icon__sun {
       fill: oklch(78.95% 0.13901149690990544 97.30600066166386);
-
     }
     .icon__sun-stroke {
       fill: none;
@@ -174,7 +189,7 @@
       transform-origin: 50% 50%;
       mask: linear-gradient(-35deg, #fff, #0000);
     }
-    
+
     .icon__cloud-clip {
       backdrop-filter: blur(20px) brightness(0.8) saturate(1.8);
       clip-path: url(#cloudline);
@@ -182,7 +197,7 @@
       width: 100%;
       transform: translateZ(0);
     }
-    
+
     .icon__cloud {
       fill: hsl(0 0% 100% / 0.8);
       mask: linear-gradient(#fff, #ffffff90 50%, #ffffff50);
@@ -191,9 +206,10 @@
       fill: none;
       stroke: #fff;
       stroke-width: 10px;
-      mask: linear-gradient(-35deg, #ffffff90, #ffffff30 30% 40%, #fff) 50% 50% / calc(100% + 10px) calc(100% + 10px)  no-repeat;
+      mask: linear-gradient(-35deg, #ffffff90, #ffffff30 30% 40%, #fff) 50% 50% /
+        calc(100% + 10px) calc(100% + 10px) no-repeat;
     }
-    
+
     .icon__svg {
       height: 90%;
       position: absolute;
@@ -219,15 +235,14 @@
 
     &::after {
       /* mix-blend-mode: plus-lighter; */
-      box-shadow: 0 0 1px .8px hsl(0 0% 100% / .8) inset;
+      box-shadow: 0 0 1px 0.8px hsl(0 0% 100% / 0.8) inset;
       mask: linear-gradient(-35deg, #ffffff80, #ffffff30 30% 60%, #fff);
     }
-    
-    
+
     @supports (corner-shape: squircle) {
       border-radius: 50%;
       corner-shape: squircle;
-/*       border-radius: 100px; */
+      /*       border-radius: 100px; */
     }
   }
 }
@@ -286,8 +301,9 @@
     display: grid;
     place-items: center;
     min-height: 100vh;
-    font-family: 'SF Pro Text', 'SF Pro Icons', 'AOS Icons', 'Helvetica Neue',
-      Helvetica, Arial, sans-serif, system-ui;
+    font-family:
+      'SF Pro Text', 'SF Pro Icons', 'AOS Icons', 'Helvetica Neue', Helvetica,
+      Arial, sans-serif, system-ui;
   }
 
   body::before {
@@ -297,11 +313,8 @@
     height: 100vh;
     width: 100vw;
     position: fixed;
-    background: linear-gradient(
-          90deg,
-          var(--line) 1px,
-          transparent 1px var(--size)
-        )
+    background:
+      linear-gradient(90deg, var(--line) 1px, transparent 1px var(--size))
         calc(var(--size) * 0.36) 50% / var(--size) var(--size),
       linear-gradient(var(--line) 1px, transparent 1px var(--size)) 0%
         calc(var(--size) * 0.32) / var(--size) var(--size);
