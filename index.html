@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -10,8 +10,8 @@
     <script type="module" src="script.js"></script>
   </head>
   <body>
-<span class="arrow arrow--instruction">
-      <span>move around<br/>this</span>
+    <span class="arrow arrow--instruction">
+      <span>move around<br />this</span>
       <svg viewBox="0 0 122 97" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path
           fill-rule="evenodd"
@@ -22,7 +22,7 @@
       </svg>
     </span>
     <span class="arrow arrow--detail">
-      <span>masked pseudo<br/>inset shadow</span>
+      <span>masked pseudo<br />inset shadow</span>
       <svg viewBox="0 0 122 97" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path
           fill-rule="evenodd"
@@ -52,32 +52,63 @@
         </svg> -->
         <!-- but we duplicate to create our exploding effect -->
         <!-- one for the sun -->
-        <svg class="icon__svg" viewBox="0 0 630 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg
+          class="icon__svg"
+          viewBox="0 0 630 630"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
           <circle class="icon__sun" cx="451" cy="242" r="142" />
         </svg>
         <!-- one for the sun stroke -->
-        <svg class="icon__svg" viewBox="0 0 630 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg
+          class="icon__svg"
+          viewBox="0 0 630 630"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
           <circle class="icon__sun-stroke" cx="451" cy="242" r="131" />
         </svg>
         <!-- one for the cloud -->
-        <svg class="icon__svg" viewBox="0 0 630 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg
+          class="icon__svg"
+          viewBox="0 0 630 630"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
           <!-- cloud backdrop is just a div with a backdrop-filter and a clip-path -->
           <foreignObject x="-12" y="117" width="592" height="444">
-            <div class="icon__cloud-clip" xmlns="http://www.w3.org/1999/xhtml"></div>
+            <div
+              class="icon__cloud-clip"
+              xmlns="http://www.w3.org/1999/xhtml"
+            ></div>
           </foreignObject>
-          <path class="icon__cloud" d="M250.5 167C310.586 167 361.861 205.121 381.943 258.738C388.792 257.595 395.827 257 403 257C473.14 257 530 313.86 530 384C530 454.14 473.14 511 403 511C399.899 511 396.825 510.886 393.78 510.668C391.048 510.887 388.287 511 385.5 511H142.5C84.7862 511 38 463.214 38 405.5C38 359.115 68.2218 319.142 110.049 305.237C112.023 228.552 174.149 167 250.5 167Z" />
+          <path
+            class="icon__cloud"
+            d="M250.5 167C310.586 167 361.861 205.121 381.943 258.738C388.792 257.595 395.827 257 403 257C473.14 257 530 313.86 530 384C530 454.14 473.14 511 403 511C399.899 511 396.825 510.886 393.78 510.668C391.048 510.887 388.287 511 385.5 511H142.5C84.7862 511 38 463.214 38 405.5C38 359.115 68.2218 319.142 110.049 305.237C112.023 228.552 174.149 167 250.5 167Z"
+          />
           <defs>
             <clipPath id="cloudline" transform="translate(12 -117)">
-              <path d="M250.5 167C310.586 167 361.861 205.121 381.943 258.738C388.792 257.595 395.827 257 403 257C473.14 257 530 313.86 530 384C530 454.14 473.14 511 403 511C399.899 511 396.825 510.886 393.78 510.668C391.048 510.887 388.287 511 385.5 511H142.5C84.7862 511 38 463.214 38 405.5C38 359.115 68.2218 319.142 110.049 305.237C112.023 228.552 174.149 167 250.5 167Z"/>
+              <path
+                d="M250.5 167C310.586 167 361.861 205.121 381.943 258.738C388.792 257.595 395.827 257 403 257C473.14 257 530 313.86 530 384C530 454.14 473.14 511 403 511C399.899 511 396.825 510.886 393.78 510.668C391.048 510.887 388.287 511 385.5 511H142.5C84.7862 511 38 463.214 38 405.5C38 359.115 68.2218 319.142 110.049 305.237C112.023 228.552 174.149 167 250.5 167Z"
+              />
             </clipPath>
           </defs>
         </svg>
         <!-- one for the cloud stroke -->
-        <svg class="icon__svg" viewBox="0 0 630 630" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path class="icon__cloud-stroke" d="M250.5 178C308.697 178 357.926 216.834 374.249 270.282C383.149 268.137 392.442 267 402 267C467.17 267 520 319.83 520 385C520 440.874 481.166 487.675 429.017 499.891C421.183 501.919 412.968 503 404.5 503H145.5C91.6522 503 48 459.348 48 405.5C48 360.108 79.0196 321.959 121.018 311.099C121.007 310.4 121 309.701 121 309C121 236.651 178.979 178 250.5 178Z" fill="#FF0000"/>
+        <svg
+          class="icon__svg"
+          viewBox="0 0 630 630"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            class="icon__cloud-stroke"
+            d="M250.5 178C308.697 178 357.926 216.834 374.249 270.282C383.149 268.137 392.442 267 402 267C467.17 267 520 319.83 520 385C520 440.874 481.166 487.675 429.017 499.891C421.183 501.919 412.968 503 404.5 503H145.5C91.6522 503 48 459.348 48 405.5C48 360.108 79.0196 321.959 121.018 311.099C121.007 310.4 121 309.701 121 309C121 236.651 178.979 178 250.5 178Z"
+            fill="#FF0000"
+          />
         </svg>
       </button>
     </main>
-    
   </body>
 </html>
